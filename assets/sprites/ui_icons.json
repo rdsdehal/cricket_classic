@@ -1,0 +1,21 @@
+{
+  "image": "ui_icons.png",
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "columns": 5,
+  "rows": 2,
+  "frameCount": 10,
+  "frameNames": [
+    "icon.wicket",
+    "icon.ball",
+    "icon.bat",
+    "icon.helmet",
+    "icon.glove",
+    "icon.target",
+    "icon.chevronUp",
+    "icon.chevronDown",
+    "icon.pause",
+    "icon.boundary"
+  ],
+  "animations": {}
+}

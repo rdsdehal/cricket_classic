@@ -1,0 +1,63 @@
+{
+  "image": "view_bowling.png",
+  "width": 640,
+  "height": 360,
+  "camera": {
+    "centerX": 320,
+    "horizonY": 20,
+    "focalPixels": 480,
+    "cameraHeightMetres": 5,
+    "cameraBehindBowlerMetres": 9
+  },
+  "pitch": {
+    "lengthMetres": 20.12,
+    "halfWidthMetres": 1.525,
+    "poppingCreaseOffsetMetres": 1.22,
+    "creaseHalfSpanMetres": 1.83,
+    "returnCreaseHalfWidthMetres": 1.32,
+    "squareOvershootMetres": 2.6
+  },
+  "ground": {
+    "boundaryDepthMetres": 88,
+    "boundaryEdgeBulgeMetres": -18
+  },
+  "axes": {
+    "x": "lateral metres, +x is screen right, 0 = middle stump",
+    "y": "metres above the pitch surface",
+    "z": "metres down the pitch, 0 = striker stumps, 20.12 = bowler stumps"
+  },
+  "formula": {
+    "depth": "depth = pitch.lengthMetres - z + camera.cameraBehindBowlerMetres",
+    "pixelsPerMetre": "camera.focalPixels / depth",
+    "screenX": "camera.centerX + x * pixelsPerMetre",
+    "screenY": "camera.horizonY + (camera.cameraHeightMetres - y) * pixelsPerMetre",
+    "spriteScale": "(heightMetres * pixelsPerMetre) / spriteHeightPixels, spriteHeightPixels = 41"
+  },
+  "keyPoints": {
+    "strikerStumps": {
+      "x": 320,
+      "y": 102.42,
+      "pixelsPerMetre": 16.484
+    },
+    "strikerCrease": {
+      "x": 320,
+      "y": 106.02,
+      "pixelsPerMetre": 17.204
+    },
+    "bowlerStumps": {
+      "x": 320,
+      "y": 286.67,
+      "pixelsPerMetre": 53.333
+    },
+    "bowlerCrease": {
+      "x": 320,
+      "y": 254.83,
+      "pixelsPerMetre": 46.967
+    },
+    "typicalReleasePoint": {
+      "x": 320,
+      "y": 152.57,
+      "pixelsPerMetre": 45.714
+    }
+  }
+}

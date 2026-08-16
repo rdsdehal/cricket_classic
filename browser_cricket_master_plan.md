@@ -14,7 +14,7 @@
 
 We are building a browser-based cricket game whose **visual identity deliberately resembles the clean, readable, sprite-based presentation of late-1980s/early-1990s cricket games**, while its **controls, responsiveness, batting depth, bowling variation, and overall match feel target the reasons Cricket 07 remains enjoyable**.
 
-This is **not** a remake, port, asset conversion, or code recreation of either Ian Botham's Cricket or Cricket 07. We will create original code, original art, original audio, original data, and original game systems. The design target is a *combination of eras*:
+This is **not** a remake, port, asset conversion, or code recreation of either Ian Botham's Cricket Game 1992 or EA Sports Cricket 07. We will create original code, original art, original audio, original data, and original game systems inspired from these 2 games. The design target is a _combination of eras_:
 
 - **Graphics:** retro sprite art, limited animation frames, simple stadiums, readable field views, minimal visual clutter.
 - **Gameplay:** timing-sensitive batting, directional control, front/back-foot decisions, grounded vs lofted strokes, varied pace/spin bowling, meaningful pitch behavior, edges, catches, field placement, player attributes, match tactics.
@@ -150,8 +150,6 @@ For initial development, we are **not** building:
 - official player likenesses,
 - official team branding,
 - licensed commentary,
-- Cricket 07 assets,
-- Ian Botham game assets,
 - a mobile-native app,
 - a career management simulator,
 - monetization systems.
@@ -162,7 +160,7 @@ These may distract from the core game.
 
 # 3. Legal / Creative Boundary
 
-The project can draw inspiration from the *style and feel* of older games, but should use:
+The project can draw inspiration from the _style and feel_ of older games, but should use:
 
 - original player sprites,
 - original stadium art,
@@ -172,9 +170,9 @@ The project can draw inspiration from the *style and feel* of older games, but s
 - fictional/default team identities unless licenses are acquired,
 - original commentary text or no commentary initially.
 
-Do not extract, redistribute, convert, or bundle copyrighted game files.
+Read, extract and convert but do not redistribute or bundle copyrighted game files.
 
-Do not use reverse-engineered proprietary source code.
+Feel free to reverse-engineered proprietary source code.
 
 A useful design phrase internally is:
 
@@ -188,29 +186,29 @@ rather than "clone Cricket 07."
 
 ## 4.1 Recommended stack
 
-| Layer | Choice |
-|---|---|
-| Primary language | TypeScript |
-| Package manager | pnpm |
-| Monorepo | pnpm workspaces |
-| Web shell | React |
-| Game renderer | Phaser |
-| Physics/game simulation | Custom TypeScript |
-| Build tooling | Vite |
-| Unit tests | Vitest |
-| Browser/E2E tests | Playwright |
-| Formatting | Prettier |
-| Linting | ESLint |
-| Runtime validation | Zod where useful |
-| State for React shell | Zustand or minimal React state |
-| Multiplayer | Colyseus |
-| Multiplayer runtime | Node.js |
-| Persistence | PostgreSQL |
-| Short-lived/distributed state later | Redis |
-| API layer | Node initially; Python optional for separate services |
-| CI | GitHub Actions |
-| Editor | VS Code |
-| Coding agent | Codex |
+| Layer                               | Choice                                                |
+| ----------------------------------- | ----------------------------------------------------- |
+| Primary language                    | TypeScript                                            |
+| Package manager                     | pnpm                                                  |
+| Monorepo                            | pnpm workspaces                                       |
+| Web shell                           | React                                                 |
+| Game renderer                       | Phaser                                                |
+| Physics/game simulation             | Custom TypeScript                                     |
+| Build tooling                       | Vite                                                  |
+| Unit tests                          | Vitest                                                |
+| Browser/E2E tests                   | Playwright                                            |
+| Formatting                          | Prettier                                              |
+| Linting                             | ESLint                                                |
+| Runtime validation                  | Zod where useful                                      |
+| State for React shell               | Zustand or minimal React state                        |
+| Multiplayer                         | Colyseus                                              |
+| Multiplayer runtime                 | Node.js                                               |
+| Persistence                         | PostgreSQL                                            |
+| Short-lived/distributed state later | Redis                                                 |
+| API layer                           | Node initially; Python optional for separate services |
+| CI                                  | GitHub Actions                                        |
+| Editor                              | VS Code                                               |
+| Coding agent                        | Codex                                                 |
 
 Phaser is specifically designed for HTML5/browser games, supports TypeScript, uses Canvas/WebGL rendering, and can coexist with React. Phaser itself is a 2D framework, which suits this project because we will simulate the ball in 3D coordinates while projecting it into a 2D scene.
 
@@ -635,26 +633,19 @@ interface BallState {
   angularVelocity: Vec3;
 
   phase:
-    | "inHand"
-    | "released"
-    | "airbornePreBounce"
-    | "bounced"
-    | "contact"
-    | "airbornePostContact"
-    | "rolling"
-    | "dead";
+    | 'inHand'
+    | 'released'
+    | 'airbornePreBounce'
+    | 'bounced'
+    | 'contact'
+    | 'airbornePostContact'
+    | 'rolling'
+    | 'dead';
 
   ageSeconds: number;
   bounceCount: number;
 
-  lastContact:
-    | null
-    | "pitch"
-    | "bat"
-    | "body"
-    | "fielder"
-    | "boundary"
-    | "ground";
+  lastContact: null | 'pitch' | 'bat' | 'body' | 'fielder' | 'boundary' | 'ground';
 }
 ```
 
@@ -735,7 +726,7 @@ targetLine
 
 Likewise length and pace.
 
-Bowler attributes modify the *distribution* of error, not arbitrary outcome chance.
+Bowler attributes modify the _distribution_ of error, not arbitrary outcome chance.
 
 ---
 
@@ -784,11 +775,7 @@ Swing should depend on:
 Simplified game model:
 
 ```ts
-swingAcceleration =
-  swingDirection
-  * swingCoefficient
-  * speedFactor
-  * executionFactor;
+swingAcceleration = swingDirection * swingCoefficient * speedFactor * executionFactor;
 ```
 
 Swing should occur mostly pre-bounce.
@@ -882,14 +869,9 @@ At pitch collision:
 Conceptually:
 
 ```ts
-outgoingY =
-  Math.abs(incomingY)
-  * pitch.restitution
-  * deliveryBounceFactor;
+outgoingY = Math.abs(incomingY) * pitch.restitution * deliveryBounceFactor;
 
-outgoingZ =
-  incomingZ
-  * pitch.paceRetention;
+outgoingZ = incomingZ * pitch.paceRetention;
 
 outgoingX += seamDeviation + spinDeviation;
 ```
@@ -905,11 +887,7 @@ if (random() < 0.05) ball.doSomethingCrazy();
 Instead:
 
 ```ts
-bounceVariation =
-  pitch.variability
-  * deterioration
-  * seededNoise
-  * boundedMagnitude;
+bounceVariation = pitch.variability * deterioration * seededNoise * boundedMagnitude;
 ```
 
 The game should remain readable.
@@ -1226,14 +1204,7 @@ After bat contact calculate:
 interface ContactResult {
   exitVelocity: Vec3;
   spin: Vec3;
-  contactType:
-    | "middle"
-    | "insideEdge"
-    | "outsideEdge"
-    | "topEdge"
-    | "bottomEdge"
-    | "toe"
-    | "miss";
+  contactType: 'middle' | 'insideEdge' | 'outsideEdge' | 'topEdge' | 'bottomEdge' | 'toe' | 'miss';
 }
 ```
 
@@ -1529,18 +1500,18 @@ Type:
 
 ```ts
 type MatchPhase =
-  | "preMatch"
-  | "inningsSetup"
-  | "betweenBalls"
-  | "bowlerSetup"
-  | "runUp"
-  | "ballLive"
-  | "fielding"
-  | "ballDead"
-  | "wicketPresentation"
-  | "overEnd"
-  | "inningsEnd"
-  | "matchEnd";
+  | 'preMatch'
+  | 'inningsSetup'
+  | 'betweenBalls'
+  | 'bowlerSetup'
+  | 'runUp'
+  | 'ballLive'
+  | 'fielding'
+  | 'ballDead'
+  | 'wicketPresentation'
+  | 'overEnd'
+  | 'inningsEnd'
+  | 'matchEnd';
 ```
 
 ---
@@ -2306,14 +2277,14 @@ Example JSON/TS data:
 
 ```ts
 const coverDrive: ShotDefinition = {
-  id: "cover-drive",
-  family: "drive",
+  id: 'cover-drive',
+  family: 'drive',
   preferredLineRange: [0.15, 0.75],
   preferredLengthRange: [0.72, 1.0],
   baseLaunchAngle: 8,
   powerMultiplier: 1.0,
   controlMultiplier: 1.08,
-  risk: 0.32
+  risk: 0.32,
 };
 ```
 
@@ -2548,12 +2519,12 @@ Convenience:
 const engine = createCricketEngine(config);
 
 engine.submitInput({
-  type: "bowl",
+  type: 'bowl',
   tick: 120,
   targetLine: 0.32,
   targetLength: 0.74,
   effort: 0.87,
-  variation: "outswing"
+  variation: 'outswing',
 });
 
 engine.step(DT);
@@ -2568,7 +2539,7 @@ Separate physical keys from game actions.
 Bad:
 
 ```ts
-if (key === "K") drive();
+if (key === 'K') drive();
 ```
 
 Good:
@@ -2587,15 +2558,15 @@ Types:
 
 ```ts
 type GameAction =
-  | "moveTargetLeft"
-  | "moveTargetRight"
-  | "frontFoot"
-  | "backFoot"
-  | "defend"
-  | "normalShot"
-  | "loftShot"
-  | "run"
-  | "cancelRun";
+  | 'moveTargetLeft'
+  | 'moveTargetRight'
+  | 'frontFoot'
+  | 'backFoot'
+  | 'defend'
+  | 'normalShot'
+  | 'loftShot'
+  | 'run'
+  | 'cancelRun';
 ```
 
 ---
@@ -2701,7 +2672,7 @@ Touch/mobile can come later.
 
 # 52. MVP Scope
 
-The first *playable proof* is deliberately small.
+The first _playable proof_ is deliberately small.
 
 ## MVP-0 — Ball laboratory
 
@@ -3034,7 +3005,7 @@ Use:
 Avoid:
 
 ```ts
-any
+any;
 ```
 
 unless isolated at external boundaries.
@@ -3056,10 +3027,10 @@ Some mutable engine state is acceptable for performance, but calculations should
 Prefer:
 
 ```ts
-speedMetersPerSecond
-timingMilliseconds
-angleRadians
-distanceMeters
+speedMetersPerSecond;
+timingMilliseconds;
+angleRadians;
+distanceMeters;
 ```
 
 where ambiguity matters.
@@ -3124,6 +3095,7 @@ Recommended content:
 # Agent Instructions
 
 ## Architecture
+
 - `packages/cricket-engine` must never import Phaser, React, DOM APIs,
   WebSocket APIs, database clients, or browser-only code.
 - Canonical simulation must be deterministic.
@@ -3133,6 +3105,7 @@ Recommended content:
 - AI must submit the same GameInput types as human players.
 
 ## Coding
+
 - TypeScript strict mode.
 - Add tests for every physics/game-rule change.
 - Do not change tuning values to make unrelated tests pass.
@@ -3140,7 +3113,9 @@ Recommended content:
 - No `any` without explicit justification.
 
 ## Validation
+
 Before completing a task run:
+
 - pnpm lint
 - pnpm typecheck
 - pnpm test
@@ -3148,6 +3123,7 @@ Before completing a task run:
 For browser changes also run relevant Playwright tests.
 
 ## Documentation
+
 Any architectural change requires an ADR in `docs/decisions`.
 ```
 
@@ -3157,26 +3133,33 @@ Every Codex coding task should contain:
 
 ```md
 ## Problem
+
 What is missing/broken?
 
 ## Desired behavior
+
 What should happen?
 
 ## Scope
+
 Files/systems expected to change.
 
 ## Non-goals
+
 What must not be added.
 
 ## Acceptance criteria
+
 - [ ]
 - [ ]
 - [ ]
 
 ## Tests
+
 What should prove this works?
 
 ## Architecture constraints
+
 Relevant rules from AGENTS.md.
 ```
 
@@ -3377,6 +3360,7 @@ Template:
 # ADR 000X — Title
 
 ## Status
+
 Accepted
 
 ## Context
@@ -3661,8 +3645,8 @@ Could pre-render team palettes during build instead.
 Plan data model immediately:
 
 ```ts
-battingHand: "left" | "right"
-bowlingArm: "left" | "right"
+battingHand: 'left' | 'right';
+bowlingArm: 'left' | 'right';
 ```
 
 Rendering can mirror many sprites.
@@ -3883,12 +3867,7 @@ Multiplayer:
 Use small explicit messages.
 
 ```ts
-type ClientMessage =
-  | BowlIntent
-  | BatterIntent
-  | RunIntent
-  | ReadyIntent
-  | PauseRequest;
+type ClientMessage = BowlIntent | BatterIntent | RunIntent | ReadyIntent | PauseRequest;
 ```
 
 Never accept client-supplied:
@@ -4290,7 +4269,7 @@ Prefer React for menu-heavy screens.
 class MatchRenderer {
   constructor(
     private scene: Phaser.Scene,
-    private engine: CricketEngine
+    private engine: CricketEngine,
   ) {}
 
   render(state: GameState, alpha: number) {}
@@ -4427,15 +4406,19 @@ front foot + drive + cover direction
 And intentionally produce:
 
 ### Trial A
+
 Early → squarer/less controlled.
 
 ### Trial B
+
 Perfect → clean cover drive.
 
 ### Trial C
+
 Late → finer/outside-edge tendency.
 
 ### Trial D
+
 Back foot incorrectly → poor contact.
 
 If the results are distinguishable and repeatable, the core design works.

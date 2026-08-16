@@ -1,0 +1,32 @@
+{
+  "image": "umpire_back.png",
+  "frameWidth": 48,
+  "frameHeight": 48,
+  "columns": 8,
+  "rows": 1,
+  "frameCount": 4,
+  "frameNames": [
+    "idle.0",
+    "idle.1",
+    "signal.0",
+    "signal.1"
+  ],
+  "animations": {
+    "idle": {
+      "frames": [
+        0,
+        1
+      ],
+      "frameRate": 3,
+      "repeat": -1
+    },
+    "signal": {
+      "frames": [
+        2,
+        3
+      ],
+      "frameRate": 6,
+      "repeat": 0
+    }
+  }
+}

@@ -1,0 +1,892 @@
+{
+  "generator": "tools/asset-forge",
+  "forgeVersion": "0.1.0",
+  "internalResolution": {
+    "width": 640,
+    "height": 360
+  },
+  "spriteCell": {
+    "width": 48,
+    "height": 48
+  },
+  "originality": "All assets are generated from original code in this repository. No third-party game data, sprites, audio or fonts are used.",
+  "files": [
+    {
+      "path": "audio/ball_bounce.wav",
+      "kind": "audio",
+      "bytes": 7982,
+      "sha256": "4eca6f450c70663d",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 180
+      }
+    },
+    {
+      "path": "audio/bat_edge.wav",
+      "kind": "audio",
+      "bytes": 6218,
+      "sha256": "435fc5a51ccecd0b",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 140
+      }
+    },
+    {
+      "path": "audio/bat_middle.wav",
+      "kind": "audio",
+      "bytes": 9746,
+      "sha256": "9168ab411d371655",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 220
+      }
+    },
+    {
+      "path": "audio/bat_mishit.wav",
+      "kind": "audio",
+      "bytes": 11510,
+      "sha256": "09823c57195320ad",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 260
+      }
+    },
+    {
+      "path": "audio/bat_six.wav",
+      "kind": "audio",
+      "bytes": 15038,
+      "sha256": "749b0a01f6ee2721",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 340
+      }
+    },
+    {
+      "path": "audio/catch.wav",
+      "kind": "audio",
+      "bytes": 7100,
+      "sha256": "cb78c25c826d1e0a",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 160
+      }
+    },
+    {
+      "path": "audio/crowd_appeal.wav",
+      "kind": "audio",
+      "bytes": 50758,
+      "sha256": "5e2846f651897f96",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 1150
+      }
+    },
+    {
+      "path": "audio/crowd_cheer.wav",
+      "kind": "audio",
+      "bytes": 79424,
+      "sha256": "d325351a8358d505",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 1800
+      }
+    },
+    {
+      "path": "audio/crowd_four.wav",
+      "kind": "audio",
+      "bytes": 48554,
+      "sha256": "c59a36241d913678",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 1100
+      }
+    },
+    {
+      "path": "audio/crowd_murmur.wav",
+      "kind": "audio",
+      "bytes": 105884,
+      "sha256": "25a858a8e923261b",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 2400
+      }
+    },
+    {
+      "path": "audio/crowd_wicket.wav",
+      "kind": "audio",
+      "bytes": 92654,
+      "sha256": "bc8504035c5a711d",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 2100
+      }
+    },
+    {
+      "path": "audio/footstep.wav",
+      "kind": "audio",
+      "bytes": 4454,
+      "sha256": "5f70657ddf775dcd",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 100
+      }
+    },
+    {
+      "path": "audio/rope_thump.wav",
+      "kind": "audio",
+      "bytes": 7100,
+      "sha256": "63309f263b2f4ae3",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 160
+      }
+    },
+    {
+      "path": "audio/stumps_shatter.wav",
+      "kind": "audio",
+      "bytes": 24300,
+      "sha256": "8cfc7dcb1e1b677c",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 550
+      }
+    },
+    {
+      "path": "audio/ui_move.wav",
+      "kind": "audio",
+      "bytes": 2250,
+      "sha256": "e857294feeef9bbc",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 50
+      }
+    },
+    {
+      "path": "audio/ui_select.wav",
+      "kind": "audio",
+      "bytes": 4014,
+      "sha256": "13622ee41712d326",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 90
+      }
+    },
+    {
+      "path": "audio/umpire_cue.wav",
+      "kind": "audio",
+      "bytes": 13274,
+      "sha256": "1ec4b8a36fd6912b",
+      "meta": {
+        "sampleRate": 22050,
+        "channels": 1,
+        "bitDepth": 16,
+        "durationMs": 300
+      }
+    },
+    {
+      "path": "environment/pitch_strip.png",
+      "kind": "texture",
+      "bytes": 3119,
+      "sha256": "78cd970f473d170d",
+      "meta": {
+        "width": 64,
+        "height": 256
+      }
+    },
+    {
+      "path": "environment/stand_tile.png",
+      "kind": "tile",
+      "bytes": 509,
+      "sha256": "971813424ec417c6",
+      "meta": {
+        "width": 64,
+        "height": 56,
+        "tileable": "x"
+      }
+    },
+    {
+      "path": "environment/turf_tile.png",
+      "kind": "tile",
+      "bytes": 331,
+      "sha256": "69450e4a6b965c19",
+      "meta": {
+        "width": 32,
+        "height": 32,
+        "tileable": "xy"
+      }
+    },
+    {
+      "path": "environment/view_bowling.json",
+      "kind": "json",
+      "bytes": 1617,
+      "sha256": "725a61ee08b22894"
+    },
+    {
+      "path": "environment/view_bowling.png",
+      "kind": "backdrop",
+      "bytes": 21391,
+      "sha256": "76594174b5701442",
+      "meta": {
+        "width": 640,
+        "height": 360,
+        "camera": "bowling"
+      }
+    },
+    {
+      "path": "environment/view_field.png",
+      "kind": "backdrop",
+      "bytes": 15355,
+      "sha256": "13c2735fe934a9ec",
+      "meta": {
+        "width": 640,
+        "height": 360,
+        "camera": "field"
+      }
+    },
+    {
+      "path": "palette/palette.json",
+      "kind": "json",
+      "bytes": 4940,
+      "sha256": "66e5e09d85cf4929"
+    },
+    {
+      "path": "palette/palette.png",
+      "kind": "reference",
+      "bytes": 1330,
+      "sha256": "9cfc7055a525b718",
+      "meta": {
+        "width": 192,
+        "height": 240
+      }
+    },
+    {
+      "path": "sprites/ball.json",
+      "kind": "json",
+      "bytes": 227,
+      "sha256": "5c71a9f78053f18c"
+    },
+    {
+      "path": "sprites/ball.png",
+      "kind": "spritesheet",
+      "bytes": 221,
+      "sha256": "cb8445e0e061fe2a",
+      "meta": {
+        "width": 50,
+        "height": 10,
+        "frameWidth": 10,
+        "frameHeight": 10,
+        "columns": 5,
+        "frameCount": 5,
+        "animations": []
+      }
+    },
+    {
+      "path": "sprites/batter_front.json",
+      "kind": "json",
+      "bytes": 1647,
+      "sha256": "790852f3c08ce2ef"
+    },
+    {
+      "path": "sprites/batter_front.png",
+      "kind": "spritesheet",
+      "bytes": 5612,
+      "sha256": "c698f2272ce29026",
+      "meta": {
+        "width": 384,
+        "height": 144,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 24,
+        "animations": [
+          "idle",
+          "defendFront",
+          "driveFront",
+          "cutBack",
+          "pull",
+          "loft",
+          "leave",
+          "run",
+          "bowled"
+        ]
+      }
+    },
+    {
+      "path": "sprites/batter_left.json",
+      "kind": "json",
+      "bytes": 1812,
+      "sha256": "95437696c951c3de"
+    },
+    {
+      "path": "sprites/batter_left.png",
+      "kind": "spritesheet",
+      "bytes": 6730,
+      "sha256": "e9f969e8d92d75e7",
+      "meta": {
+        "width": 384,
+        "height": 192,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 27,
+        "animations": [
+          "idle",
+          "ready",
+          "defendFront",
+          "driveFront",
+          "cutBack",
+          "pull",
+          "loft",
+          "leave",
+          "run",
+          "bowled"
+        ]
+      }
+    },
+    {
+      "path": "sprites/batter_right.json",
+      "kind": "json",
+      "bytes": 1813,
+      "sha256": "f121750f714c3903"
+    },
+    {
+      "path": "sprites/batter_right.png",
+      "kind": "spritesheet",
+      "bytes": 6746,
+      "sha256": "bfa20ae7b5232131",
+      "meta": {
+        "width": 384,
+        "height": 192,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 27,
+        "animations": [
+          "idle",
+          "ready",
+          "defendFront",
+          "driveFront",
+          "cutBack",
+          "pull",
+          "loft",
+          "leave",
+          "run",
+          "bowled"
+        ]
+      }
+    },
+    {
+      "path": "sprites/bowler_back.json",
+      "kind": "json",
+      "bytes": 683,
+      "sha256": "80283baf89f07f34"
+    },
+    {
+      "path": "sprites/bowler_back.png",
+      "kind": "spritesheet",
+      "bytes": 2214,
+      "sha256": "7eb4ab79d4d42c43",
+      "meta": {
+        "width": 384,
+        "height": 96,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 9,
+        "animations": [
+          "runup",
+          "delivery",
+          "follow"
+        ]
+      }
+    },
+    {
+      "path": "sprites/bowler_fast_left.json",
+      "kind": "json",
+      "bytes": 884,
+      "sha256": "107af7432fc2436f"
+    },
+    {
+      "path": "sprites/bowler_fast_left.png",
+      "kind": "spritesheet",
+      "bytes": 2892,
+      "sha256": "ca68c7f3e77db43f",
+      "meta": {
+        "width": 384,
+        "height": 96,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 13,
+        "animations": [
+          "runup",
+          "leap",
+          "delivery",
+          "follow"
+        ]
+      }
+    },
+    {
+      "path": "sprites/bowler_fast_right.json",
+      "kind": "json",
+      "bytes": 885,
+      "sha256": "9c3fef6a325c8449"
+    },
+    {
+      "path": "sprites/bowler_fast_right.png",
+      "kind": "spritesheet",
+      "bytes": 2940,
+      "sha256": "7ee6956ce4de8461",
+      "meta": {
+        "width": 384,
+        "height": 96,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 13,
+        "animations": [
+          "runup",
+          "leap",
+          "delivery",
+          "follow"
+        ]
+      }
+    },
+    {
+      "path": "sprites/bowler_spin_left.json",
+      "kind": "json",
+      "bytes": 687,
+      "sha256": "0eff4d590663f5df"
+    },
+    {
+      "path": "sprites/bowler_spin_left.png",
+      "kind": "spritesheet",
+      "bytes": 2070,
+      "sha256": "42371ee870909dc6",
+      "meta": {
+        "width": 384,
+        "height": 96,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 9,
+        "animations": [
+          "runup",
+          "delivery",
+          "follow"
+        ]
+      }
+    },
+    {
+      "path": "sprites/bowler_spin_right.json",
+      "kind": "json",
+      "bytes": 688,
+      "sha256": "51d0654cfd771b61"
+    },
+    {
+      "path": "sprites/bowler_spin_right.png",
+      "kind": "spritesheet",
+      "bytes": 2058,
+      "sha256": "da42f66c7f39a2fa",
+      "meta": {
+        "width": 384,
+        "height": 96,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 9,
+        "animations": [
+          "runup",
+          "delivery",
+          "follow"
+        ]
+      }
+    },
+    {
+      "path": "sprites/fielder_crimson.json",
+      "kind": "json",
+      "bytes": 1343,
+      "sha256": "a36eb94bd7532d21"
+    },
+    {
+      "path": "sprites/fielder_crimson.png",
+      "kind": "spritesheet",
+      "bytes": 3677,
+      "sha256": "e4a6755bcfd93d90",
+      "meta": {
+        "width": 384,
+        "height": 144,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 17,
+        "animations": [
+          "idle",
+          "run",
+          "dive",
+          "pickup",
+          "catchLow",
+          "catchChest",
+          "catchHigh",
+          "throw"
+        ]
+      }
+    },
+    {
+      "path": "sprites/fielder_forest.json",
+      "kind": "json",
+      "bytes": 1342,
+      "sha256": "9f4a89b8bc11ec2d"
+    },
+    {
+      "path": "sprites/fielder_forest.png",
+      "kind": "spritesheet",
+      "bytes": 3684,
+      "sha256": "95c8106599768e28",
+      "meta": {
+        "width": 384,
+        "height": 144,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 17,
+        "animations": [
+          "idle",
+          "run",
+          "dive",
+          "pickup",
+          "catchLow",
+          "catchChest",
+          "catchHigh",
+          "throw"
+        ]
+      }
+    },
+    {
+      "path": "sprites/fielder_gold.json",
+      "kind": "json",
+      "bytes": 1340,
+      "sha256": "5bee3fecfa42ed44"
+    },
+    {
+      "path": "sprites/fielder_gold.png",
+      "kind": "spritesheet",
+      "bytes": 3683,
+      "sha256": "6e7c4e9d5de9d256",
+      "meta": {
+        "width": 384,
+        "height": 144,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 17,
+        "animations": [
+          "idle",
+          "run",
+          "dive",
+          "pickup",
+          "catchLow",
+          "catchChest",
+          "catchHigh",
+          "throw"
+        ]
+      }
+    },
+    {
+      "path": "sprites/fielder_navy.json",
+      "kind": "json",
+      "bytes": 1340,
+      "sha256": "e59f2fda2e128e92"
+    },
+    {
+      "path": "sprites/fielder_navy.png",
+      "kind": "spritesheet",
+      "bytes": 3678,
+      "sha256": "ef285ccb98c86a6b",
+      "meta": {
+        "width": 384,
+        "height": 144,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 17,
+        "animations": [
+          "idle",
+          "run",
+          "dive",
+          "pickup",
+          "catchLow",
+          "catchChest",
+          "catchHigh",
+          "throw"
+        ]
+      }
+    },
+    {
+      "path": "sprites/keeper_front.json",
+      "kind": "json",
+      "bytes": 560,
+      "sha256": "b22474d4741dd2bf"
+    },
+    {
+      "path": "sprites/keeper_front.png",
+      "kind": "spritesheet",
+      "bytes": 1167,
+      "sha256": "bde592f4a5faa9e1",
+      "meta": {
+        "width": 384,
+        "height": 48,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 5,
+        "animations": [
+          "crouch",
+          "take",
+          "rise"
+        ]
+      }
+    },
+    {
+      "path": "sprites/keeper.json",
+      "kind": "json",
+      "bytes": 835,
+      "sha256": "5763c7abf9916ee8"
+    },
+    {
+      "path": "sprites/keeper.png",
+      "kind": "spritesheet",
+      "bytes": 2375,
+      "sha256": "ecc8bdc19a0ddce0",
+      "meta": {
+        "width": 384,
+        "height": 96,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 9,
+        "animations": [
+          "crouch",
+          "rise",
+          "dive",
+          "take",
+          "stump"
+        ]
+      }
+    },
+    {
+      "path": "sprites/marker.json",
+      "kind": "json",
+      "bytes": 198,
+      "sha256": "c21705c1c997bbf0"
+    },
+    {
+      "path": "sprites/marker.png",
+      "kind": "spritesheet",
+      "bytes": 154,
+      "sha256": "8cde0a5de0a33e36",
+      "meta": {
+        "width": 56,
+        "height": 14,
+        "frameWidth": 28,
+        "frameHeight": 14,
+        "columns": 2,
+        "frameCount": 2,
+        "animations": []
+      }
+    },
+    {
+      "path": "sprites/shadow.json",
+      "kind": "json",
+      "bytes": 223,
+      "sha256": "6059d5c10b4c27c4"
+    },
+    {
+      "path": "sprites/shadow.png",
+      "kind": "spritesheet",
+      "bytes": 159,
+      "sha256": "f412998850a149c9",
+      "meta": {
+        "width": 104,
+        "height": 12,
+        "frameWidth": 26,
+        "frameHeight": 12,
+        "columns": 4,
+        "frameCount": 4,
+        "animations": []
+      }
+    },
+    {
+      "path": "sprites/stumps.json",
+      "kind": "json",
+      "bytes": 251,
+      "sha256": "b4351821f3b6bda9"
+    },
+    {
+      "path": "sprites/stumps.png",
+      "kind": "spritesheet",
+      "bytes": 524,
+      "sha256": "797206332a49874e",
+      "meta": {
+        "width": 128,
+        "height": 48,
+        "frameWidth": 32,
+        "frameHeight": 48,
+        "columns": 4,
+        "frameCount": 4,
+        "animations": []
+      }
+    },
+    {
+      "path": "sprites/ui_icons.json",
+      "kind": "json",
+      "bytes": 355,
+      "sha256": "969c4c325625fa6f"
+    },
+    {
+      "path": "sprites/ui_icons.png",
+      "kind": "spritesheet",
+      "bytes": 489,
+      "sha256": "c1cbdc5d56162eee",
+      "meta": {
+        "width": 80,
+        "height": 32,
+        "frameWidth": 16,
+        "frameHeight": 16,
+        "columns": 5,
+        "frameCount": 10,
+        "animations": []
+      }
+    },
+    {
+      "path": "sprites/umpire_back.json",
+      "kind": "json",
+      "bytes": 447,
+      "sha256": "b9e2024135c7e2fd"
+    },
+    {
+      "path": "sprites/umpire_back.png",
+      "kind": "spritesheet",
+      "bytes": 887,
+      "sha256": "a10fd786ee67b455",
+      "meta": {
+        "width": 384,
+        "height": 48,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 4,
+        "animations": [
+          "idle",
+          "signal"
+        ]
+      }
+    },
+    {
+      "path": "sprites/umpire.json",
+      "kind": "json",
+      "bytes": 842,
+      "sha256": "7f75ea9ffd24fea1"
+    },
+    {
+      "path": "sprites/umpire.png",
+      "kind": "spritesheet",
+      "bytes": 1560,
+      "sha256": "980cd7df32ad1f06",
+      "meta": {
+        "width": 384,
+        "height": 96,
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "columns": 8,
+        "frameCount": 10,
+        "animations": [
+          "idle",
+          "out",
+          "wide",
+          "four",
+          "six"
+        ]
+      }
+    },
+    {
+      "path": "ui/font.json",
+      "kind": "json",
+      "bytes": 193,
+      "sha256": "4edc778b39793961"
+    },
+    {
+      "path": "ui/font.png",
+      "kind": "font",
+      "bytes": 623,
+      "sha256": "631326a7b3f29535",
+      "meta": {
+        "width": 128,
+        "height": 32
+      }
+    },
+    {
+      "path": "ui/panel.png",
+      "kind": "nineslice",
+      "bytes": 117,
+      "sha256": "6f92a7454d245197",
+      "meta": {
+        "width": 24,
+        "height": 24,
+        "corner": 8
+      }
+    },
+    {
+      "path": "ui/timing_meter.png",
+      "kind": "sprite",
+      "bytes": 217,
+      "sha256": "c3b0c2d4c98d982e",
+      "meta": {
+        "width": 128,
+        "height": 14
+      }
+    },
+    {
+      "path": "ui/timing_needle.png",
+      "kind": "sprite",
+      "bytes": 90,
+      "sha256": "5461aa1c74a29df1",
+      "meta": {
+        "width": 5,
+        "height": 20
+      }
+    }
+  ]
+}

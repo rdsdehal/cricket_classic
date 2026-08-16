@@ -1,0 +1,207 @@
+{
+  "note": "Every channel is a multiple of 0x11 (12-bit safe). Original to this project.",
+  "groups": {
+    "ink": {
+      "outline": "#221122",
+      "shadow": "#224422",
+      "night": "#111122"
+    },
+    "sky": {
+      "high": "#3377cc",
+      "mid": "#66aadd",
+      "low": "#99ccee",
+      "haze": "#bbddee"
+    },
+    "turf": {
+      "light": "#77bb55",
+      "mid": "#66aa44",
+      "dark": "#559933",
+      "deep": "#448822",
+      "shade": "#337722"
+    },
+    "pitch": {
+      "light": "#ddbb77",
+      "mid": "#ccaa66",
+      "dark": "#bb9955",
+      "worn": "#aa8844",
+      "crease": "#ffeecc"
+    },
+    "kit": {
+      "white": "#eeeedd",
+      "whiteShade": "#ccccbb",
+      "whiteDark": "#aaaa99",
+      "trouser": "#eeeedd",
+      "trouserShade": "#bbbbaa",
+      "boot": "#ffffff",
+      "bootShade": "#667777",
+      "pad": "#ffffdd",
+      "padShade": "#ddddbb",
+      "glove": "#ffffee",
+      "gloveShade": "#ccccaa"
+    },
+    "skin": {
+      "light": "#ffccaa",
+      "lightShade": "#dd9977",
+      "mid": "#dd9966",
+      "midShade": "#aa7744",
+      "deep": "#885533"
+    },
+    "ball": {
+      "red": "#cc2222",
+      "redDark": "#991111",
+      "redLight": "#ee5544",
+      "seam": "#ffeecc"
+    },
+    "bat": {
+      "willow": "#ffeebb",
+      "willowShade": "#ddaa66",
+      "willowEdge": "#885522",
+      "grip": "#333344"
+    },
+    "helmet": {
+      "navy": "#223377",
+      "navyShade": "#112255",
+      "grille": "#778899"
+    },
+    "team": {
+      "red": "#cc3344",
+      "redShade": "#992233",
+      "blue": "#3366bb",
+      "blueShade": "#224488",
+      "gold": "#ddaa33",
+      "goldShade": "#aa7722",
+      "green": "#227755",
+      "greenShade": "#115544"
+    },
+    "stand": {
+      "dark": "#445566",
+      "mid": "#556677",
+      "light": "#667788",
+      "roof": "#334455",
+      "sightscreen": "#eeeedd"
+    },
+    "crowd": [
+      "#ee8855",
+      "#7799dd",
+      "#ddcc66",
+      "#cc6699",
+      "#eeeeee",
+      "#55bb99",
+      "#dd5544",
+      "#9977cc"
+    ],
+    "ui": {
+      "panel": "#112233",
+      "panelHi": "#224466",
+      "panelLow": "#001122",
+      "border": "#334466",
+      "ink": "#ffddaa",
+      "inkDim": "#bb9966",
+      "accent": "#ffcc44",
+      "good": "#66dd77",
+      "warn": "#ff6655",
+      "cool": "#66ccff",
+      "white": "#ffffff"
+    }
+  },
+  "flat": {
+    "ink.outline": "#221122",
+    "ink.shadow": "#224422",
+    "ink.night": "#111122",
+    "sky.high": "#3377cc",
+    "sky.mid": "#66aadd",
+    "sky.low": "#99ccee",
+    "sky.haze": "#bbddee",
+    "turf.light": "#77bb55",
+    "turf.mid": "#66aa44",
+    "turf.dark": "#559933",
+    "turf.deep": "#448822",
+    "turf.shade": "#337722",
+    "pitch.light": "#ddbb77",
+    "pitch.mid": "#ccaa66",
+    "pitch.dark": "#bb9955",
+    "pitch.worn": "#aa8844",
+    "pitch.crease": "#ffeecc",
+    "kit.white": "#eeeedd",
+    "kit.whiteShade": "#ccccbb",
+    "kit.whiteDark": "#aaaa99",
+    "kit.trouser": "#eeeedd",
+    "kit.trouserShade": "#bbbbaa",
+    "kit.boot": "#ffffff",
+    "kit.bootShade": "#667777",
+    "kit.pad": "#ffffdd",
+    "kit.padShade": "#ddddbb",
+    "kit.glove": "#ffffee",
+    "kit.gloveShade": "#ccccaa",
+    "skin.light": "#ffccaa",
+    "skin.lightShade": "#dd9977",
+    "skin.mid": "#dd9966",
+    "skin.midShade": "#aa7744",
+    "skin.deep": "#885533",
+    "ball.red": "#cc2222",
+    "ball.redDark": "#991111",
+    "ball.redLight": "#ee5544",
+    "ball.seam": "#ffeecc",
+    "bat.willow": "#ffeebb",
+    "bat.willowShade": "#ddaa66",
+    "bat.willowEdge": "#885522",
+    "bat.grip": "#333344",
+    "helmet.navy": "#223377",
+    "helmet.navyShade": "#112255",
+    "helmet.grille": "#778899",
+    "team.red": "#cc3344",
+    "team.redShade": "#992233",
+    "team.blue": "#3366bb",
+    "team.blueShade": "#224488",
+    "team.gold": "#ddaa33",
+    "team.goldShade": "#aa7722",
+    "team.green": "#227755",
+    "team.greenShade": "#115544",
+    "stand.dark": "#445566",
+    "stand.mid": "#556677",
+    "stand.light": "#667788",
+    "stand.roof": "#334455",
+    "stand.sightscreen": "#eeeedd",
+    "crowd.0": "#ee8855",
+    "crowd.1": "#7799dd",
+    "crowd.2": "#ddcc66",
+    "crowd.3": "#cc6699",
+    "crowd.4": "#eeeeee",
+    "crowd.5": "#55bb99",
+    "crowd.6": "#dd5544",
+    "crowd.7": "#9977cc",
+    "ui.panel": "#112233",
+    "ui.panelHi": "#224466",
+    "ui.panelLow": "#001122",
+    "ui.border": "#334466",
+    "ui.ink": "#ffddaa",
+    "ui.inkDim": "#bb9966",
+    "ui.accent": "#ffcc44",
+    "ui.good": "#66dd77",
+    "ui.warn": "#ff6655",
+    "ui.cool": "#66ccff",
+    "ui.white": "#ffffff"
+  },
+  "teams": [
+    {
+      "id": "navy",
+      "accent": "#3366bb",
+      "accentShade": "#224488"
+    },
+    {
+      "id": "crimson",
+      "accent": "#cc3344",
+      "accentShade": "#992233"
+    },
+    {
+      "id": "gold",
+      "accent": "#ddaa33",
+      "accentShade": "#aa7722"
+    },
+    {
+      "id": "forest",
+      "accent": "#227755",
+      "accentShade": "#115544"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "image": "shadow.png",
+  "frameWidth": 26,
+  "frameHeight": 12,
+  "columns": 4,
+  "rows": 1,
+  "frameCount": 4,
+  "frameNames": [
+    "shadow.0",
+    "shadow.1",
+    "shadow.2",
+    "shadow.3"
+  ],
+  "animations": {}
+}

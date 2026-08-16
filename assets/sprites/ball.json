@@ -1,0 +1,16 @@
+{
+  "image": "ball.png",
+  "frameWidth": 10,
+  "frameHeight": 10,
+  "columns": 5,
+  "rows": 1,
+  "frameCount": 5,
+  "frameNames": [
+    "ball.0",
+    "ball.1",
+    "ball.2",
+    "ball.3",
+    "ball.4"
+  ],
+  "animations": {}
+}

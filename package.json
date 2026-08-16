@@ -1,0 +1,25 @@
+{
+  "name": "browser-cricket",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.19.0",
+  "scripts": {
+    "assets": "node tools/asset-forge/src/index.mjs",
+    "dev": "pnpm assets && pnpm --parallel --filter @browser-cricket/frontend --filter @browser-cricket/backend dev",
+    "dev:frontend": "pnpm assets && pnpm --filter @browser-cricket/frontend dev",
+    "dev:backend": "pnpm --filter @browser-cricket/backend dev",
+    "build": "pnpm assets && pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.39.1",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.4"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "image": "fielder_navy.png",
+  "frameWidth": 48,
+  "frameHeight": 48,
+  "columns": 8,
+  "rows": 3,
+  "frameCount": 17,
+  "frameNames": [
+    "idle.0",
+    "idle.1",
+    "run.0",
+    "run.1",
+    "run.2",
+    "run.3",
+    "dive.0",
+    "dive.1",
+    "dive.2",
+    "pickup.0",
+    "pickup.1",
+    "catchLow.0",
+    "catchChest.0",
+    "catchHigh.0",
+    "throw.0",
+    "throw.1",
+    "throw.2"
+  ],
+  "animations": {
+    "idle": {
+      "frames": [
+        0,
+        1
+      ],
+      "frameRate": 3,
+      "repeat": -1
+    },
+    "run": {
+      "frames": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameRate": 12,
+      "repeat": -1
+    },
+    "dive": {
+      "frames": [
+        6,
+        7,
+        8
+      ],
+      "frameRate": 14,
+      "repeat": 0
+    },
+    "pickup": {
+      "frames": [
+        9,
+        10
+      ],
+      "frameRate": 10,
+      "repeat": 0
+    },
+    "catchLow": {
+      "frames": [
+        11
+      ],
+      "frameRate": 10,
+      "repeat": 0
+    },
+    "catchChest": {
+      "frames": [
+        12
+      ],
+      "frameRate": 10,
+      "repeat": 0
+    },
+    "catchHigh": {
+      "frames": [
+        13
+      ],
+      "frameRate": 10,
+      "repeat": 0
+    },
+    "throw": {
+      "frames": [
+        14,
+        15,
+        16
+      ],
+      "frameRate": 12,
+      "repeat": 0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "image": "marker.png",
+  "frameWidth": 28,
+  "frameHeight": 14,
+  "columns": 2,
+  "rows": 1,
+  "frameCount": 2,
+  "frameNames": [
+    "marker.idle",
+    "marker.pulse"
+  ],
+  "animations": {}
+}

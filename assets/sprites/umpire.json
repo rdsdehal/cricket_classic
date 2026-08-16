@@ -1,0 +1,62 @@
+{
+  "image": "umpire.png",
+  "frameWidth": 48,
+  "frameHeight": 48,
+  "columns": 8,
+  "rows": 2,
+  "frameCount": 10,
+  "frameNames": [
+    "idle.0",
+    "idle.1",
+    "out.0",
+    "out.1",
+    "wide.0",
+    "wide.1",
+    "four.0",
+    "four.1",
+    "six.0",
+    "six.1"
+  ],
+  "animations": {
+    "idle": {
+      "frames": [
+        0,
+        1
+      ],
+      "frameRate": 2,
+      "repeat": -1
+    },
+    "out": {
+      "frames": [
+        2,
+        3
+      ],
+      "frameRate": 6,
+      "repeat": 0
+    },
+    "wide": {
+      "frames": [
+        4,
+        5
+      ],
+      "frameRate": 4,
+      "repeat": 0
+    },
+    "four": {
+      "frames": [
+        6,
+        7
+      ],
+      "frameRate": 6,
+      "repeat": 0
+    },
+    "six": {
+      "frames": [
+        8,
+        9
+      ],
+      "frameRate": 5,
+      "repeat": 0
+    }
+  }
+}

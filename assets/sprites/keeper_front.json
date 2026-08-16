@@ -1,0 +1,40 @@
+{
+  "image": "keeper_front.png",
+  "frameWidth": 48,
+  "frameHeight": 48,
+  "columns": 8,
+  "rows": 1,
+  "frameCount": 5,
+  "frameNames": [
+    "crouch.0",
+    "crouch.1",
+    "take.0",
+    "take.1",
+    "rise.0"
+  ],
+  "animations": {
+    "crouch": {
+      "frames": [
+        0,
+        1
+      ],
+      "frameRate": 3,
+      "repeat": -1
+    },
+    "take": {
+      "frames": [
+        2,
+        3
+      ],
+      "frameRate": 9,
+      "repeat": 0
+    },
+    "rise": {
+      "frames": [
+        4
+      ],
+      "frameRate": 8,
+      "repeat": 0
+    }
+  }
+}

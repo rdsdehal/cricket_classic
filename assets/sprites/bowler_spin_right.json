@@ -1,0 +1,48 @@
+{
+  "image": "bowler_spin_right.png",
+  "frameWidth": 48,
+  "frameHeight": 48,
+  "columns": 8,
+  "rows": 2,
+  "frameCount": 9,
+  "frameNames": [
+    "runup.0",
+    "runup.1",
+    "runup.2",
+    "runup.3",
+    "delivery.0",
+    "delivery.1",
+    "delivery.2",
+    "follow.0",
+    "follow.1"
+  ],
+  "animations": {
+    "runup": {
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameRate": 9,
+      "repeat": -1
+    },
+    "delivery": {
+      "frames": [
+        4,
+        5,
+        6
+      ],
+      "frameRate": 12,
+      "repeat": 0
+    },
+    "follow": {
+      "frames": [
+        7,
+        8
+      ],
+      "frameRate": 10,
+      "repeat": 0
+    }
+  }
+}

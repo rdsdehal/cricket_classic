@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+
+# Generated mirror of assets/ that Vite serves. Regenerate with `pnpm assets`;
+# the committed source of truth is assets/.
+apps/frontend/public/assets/
+
+.env
+.env.*
+!.env.example
+playwright-report/
+test-results/
+

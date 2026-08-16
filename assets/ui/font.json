@@ -1,0 +1,12 @@
+{
+  "image": "font.png",
+  "frameWidth": 8,
+  "frameHeight": 8,
+  "columns": 16,
+  "rows": 4,
+  "frameCount": 64,
+  "charStart": 32,
+  "glyphWidth": 5,
+  "glyphHeight": 7,
+  "tintable": true
+}
